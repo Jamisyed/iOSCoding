@@ -1,0 +1,19 @@
+"common.cancel" = "Cancel";
+"common.delete" = "Delete";
+"common.logout" = "Logout";
+"common.error" = "Error";
+"common.ok" = "OK";
+
+"tabbar.posts.title" = "Posts";
+"tabbar.favorites.title" = "Favourites";
+
+"login.title" = "Login";
+"login.email.placeholder" = "Email";
+"login.password.placeholder" = "Password";
+"login.submit.title" = "Submit";
+
+"post.logout_confirmation.title" = "Logout";
+"post.logout_confirmation.message" = "Are you sure you want to logout?";
+
+"favorite.remove_confirmation.title" = "Remove Favourite";
+"favorite.remove_confirmation.message" = "Are you sure you want to remove this post from favourites?";
